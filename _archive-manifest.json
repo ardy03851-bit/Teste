@@ -1,0 +1,71 @@
+{
+  "archivedAt": "2026-12-08T14:38:51.928Z",
+  "sourceUrl": "https://summer-afternoon.vlucendo.com/",
+  "origin": "https://summer-afternoon.vlucendo.com",
+  "partial": false,
+  "totalFilesSaved": 93,
+  "totalFolders": 9,
+  "totalSkipped": 3,
+  "totalBytes": 18547874,
+  "folders": [
+    {
+      "folder": "/ (root)",
+      "files": 1,
+      "bytes": 7227
+    },
+    {
+      "folder": "assets/",
+      "files": 5,
+      "bytes": 1525425
+    },
+    {
+      "folder": "assets/audio/",
+      "files": 5,
+      "bytes": 3089231
+    },
+    {
+      "folder": "assets/fonts/",
+      "files": 2,
+      "bytes": 3626644
+    },
+    {
+      "folder": "assets/geometries/",
+      "files": 58,
+      "bytes": 695833
+    },
+    {
+      "folder": "assets/images/",
+      "files": 17,
+      "bytes": 8411924
+    },
+    {
+      "folder": "assets/images/controls/",
+      "files": 1,
+      "bytes": 309610
+    },
+    {
+      "folder": "assets/libs/basis/",
+      "files": 2,
+      "bytes": 539973
+    },
+    {
+      "folder": "assets/libs/draco/",
+      "files": 2,
+      "bytes": 342007
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://summer-afternoon.vlucendo.com/assets/uv/uvchecker-srgb.png",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://summer-afternoon.vlucendo.com/assets/uv/uvchecker-srgb.ktx2",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://summer-afternoon.vlucendo.com/assets/controls/circles.png",
+      "reason": "HTTP 404"
+    }
+  ]
+}
