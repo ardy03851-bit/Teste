@@ -1,9 +1,81 @@
 <!DOCTYPE html>
 <html lang="en" class="en tablet ios safari"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"><link rel="icon" type="image/png" sizes="32x32" href="assets/favicon32-e817b074.png"><link rel="icon" type="image/png" sizes="16x16" href="assets/favicon16-6f28cc4a.png"><meta name="description" content="A WebGL experiment by Vicente Lucendo."><title>Summer Afternoon</title><meta name="twitter:card" content="summary_large_image"><meta name="twitter:url" content="https://summer-afternoon.vlucendo.com"><meta name="twitter:title" content="Summer Afternoon"><meta name="twitter:description" content="A WebGL experiment by Vicente Lucendo."><meta name="twitter:image" content="assets/images/social.jpg"><meta property="og:title" content="Summer Afternoon"><meta property="og:description" content="A WebGL experiment by Vicente Lucendo."><meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:image" content="assets/images/social.jpg"><meta property="og:url" content="https://summer-afternoon.vlucendo.com"><script type="module" crossorigin="" src="assets/index-a62100c2.js"></script><style>html{text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}html,html body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background-color:#fffdf8;touch-action:none;-webkit-text-size-adjust:100%;text-size-adjust:100%}html body .click{cursor:pointer}html body #app{display:block;position:absolute;top:0;left:0;width:100%;height:100%;margin:0;padding:0;overflow:hidden}body .tp-dfwv{max-height:calc(100vh - 16px)}body .tp-dfwv::-webkit-scrollbar{width:5px}body .tp-dfwv::-webkit-scrollbar-track{background-color:#4c4f53}body .tp-dfwv::-webkit-scrollbar-thumb{background-color:#777c81}@font-face{font-family:Stylish;src:url(assets/fonts/Stylish-Regular.woff2) format("woff2"),url(assets/fonts/Stylish-Regular.woff) format("woff");font-weight:400;font-style:normal;font-display:swap}html{--default-font: "Stylish", sans-serif}
-</style><meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no, minimal-ui, viewport-fit=cover"><link rel="modulepreload" as="script" crossorigin="" href="assets/App3D-baa90e0a.js"><link rel="stylesheet" href="assets/App3D-69d7dffb.css"></head><body><div id="app"> <div id="webgl"><div></div></div> <style>/* js */
+</style><meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no, minimal-ui, viewport-fit=cover"><link rel="modulepreload" as="script" crossorigin="" href="assets/App3D-baa90e0a.js"><link rel="stylesheet" href="assets/App3D-69d7dffb.css"><style></style></head><body><div id="app"> <div id="webgl"><div></div></div> <style>/* js */
         div#webgl {
             display: block;
             position: absolute;
             width: 100%;
             height: 100%;
-        }</style> <div id="modal" class="svelte-1ska45j"><div class="cnt svelte-1ska45j"><div class="bg-dark svelte-1ska45j"></div> <div class="bg-light svelte-1ska45j"></div> <article class="svelte-1ska45j"><p class="svelte-1ska45j">You found a very pale and weird looking man! He looks like he works with computers.</p></article> <div class="button-close svelte-1ska45j inactive"><div class="interactive svelte-q6veeq" tabindex="0"><svg width="14" height="13" viewBox="0 0 14 13" fill="none" xmlns="http://www.w3.org/2000/svg" class="svelte-1ska45j"><path d="M0.953544 1.39654C1.48018 0.757055 2.42551 0.665571 3.065 1.19221L12.2188 8.7306C12.8583 9.25724 12.9497 10.2026 12.4231 10.8421C11.8965 11.4815 10.9511 11.573 10.3116 11.0464L1.15788 3.508C0.51839 2.98136 0.426906 2.03603 0.953544 1.39654Z" fill="#938D82"></path><path d="M12.0486 1.06065C12.6344 1.64643 12.6344 2.59618 12.0486 3.18197L3.66352 11.567C3.07774 12.1528 2.12799 12.1528 1.5422 11.567C0.956417 10.9812 0.956417 10.0315 1.5422 9.44572L9.92727 1.06065C10.5131 0.474861 11.4628 0.474861 12.0486 1.06065Z" fill="#938D82"></path></svg></div></div></div></div> <div id="info" class="svelte-183noqb"><div class="close-hit svelte-183noqb"></div> <div class="cnt svelte-183noqb"><div class="bg-dark svelte-183noqb"></div> <div class="bg-light svelte-183noqb"></div> <article class="svelte-183noqb"><h1 class="svelte-183noqb">Summer Afternoon</h1> <p class="svelte-183noqb">This is a web experiment I made to practice some procedural 3D art. There are 5 secrets hidden across it. I hope you can find them!</p><p class="svelte-183noqb">Thanks to Ana and Michael for their tips.</p><p class="svelte-183noqb"><a href="https://vlucendo.com" rel="noreferrer" target="_blank" class="link2">Vicente</a></p></article> <div class="button-close svelte-183noqb inactive"><div class="interactive svelte-q6veeq" tabindex="0"><svg width="14" height="13" viewBox="0 0 14 13" fill="none" xmlns="http://www.w3.org/2000/svg" class="svelte-183noqb"><path d="M0.953544 1.39654C1.48018 0.757055 2.42551 0.665571 3.065 1.19221L12.2188 8.7306C12.8583 9.25724 12.9497 10.2026 12.4231 10.8421C11.8965 11.4815 10.9511 11.573 10.3116 11.0464L1.15788 3.508C0.51839 2.98136 0.426906 2.03603 0.953544 1.39654Z" fill="#938D82"></path><path d="M12.0486 1.06065C12.6344 1.64643 12.6344 2.59618 12.0486 3.18197L3.66352 11.567C3.07774 12.1528 2.12799 12.1528 1.5422 11.567C0.956417 10.9812 0.956417 10.0315 1.5422 9.44572L9.92727 1.06065C10.5131 0.474861 11.4628 0.474861 12.0486 1.06065Z" fill="#938D82"></path></svg></div></div></div></div> <nav class="svelte-e6rgqj" style="translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px); display: flex;"><div class="button svelte-j3ei05" style="translate: none; rotate: none; scale: none; box-shadow: rgb(113, 108, 102) 2px 2px 0px; transform: translate3d(0px, 0px, 0px) rotate(10.00008deg);"><div class="interactive svelte-q6veeq" tabindex="0"><svg class="sound svelte-e6rgqj" width="17" height="13" viewBox="0 0 17 13" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10.1891 0.227726L6.12965 3.33204H4.16819C3.65646 3.33204 3.23005 3.74143 3.23005 4.27018V8.65375C3.23005 8.81868 3.27258 8.97476 3.34792 9.11054L0.815582 10.9067C0.36511 11.2262 0.25895 11.8504 0.578469 12.3009C0.897988 12.7514 1.52219 12.8576 1.97266 12.538L6.12627 9.59189H6.1468L6.17341 9.61233L11.929 5.52989V5.47601L15.623 2.85588C16.0735 2.53637 16.1796 1.91216 15.8601 1.46169C15.5406 1.01122 14.9164 0.905058 14.4659 1.22458L11.929 3.02399V1.08062C11.9119 0.176617 10.8886 -0.318087 10.1892 0.227787L10.1891 0.227726ZM11.929 7.98191L7.83329 10.887L10.1892 12.6962C10.8886 13.2421 11.929 12.7304 11.929 11.8434V7.98191Z" fill="#716C66"></path></svg></div></div> <div class="button svelte-j3ei05" style="translate: none; rotate: none; scale: none; box-shadow: rgb(113, 108, 102) 2px 2px 0px; transform: translate3d(0px, 0px, 0px) rotate(10.00008deg);"><div class="interactive svelte-q6veeq" tabindex="0"><div class="color-square svelte-e6rgqj" style="background-color: rgb(136, 173, 117);"></div></div></div> <div class="button svelte-j3ei05"><div class="interactive svelte-q6veeq" tabindex="0"><svg class="info svelte-e6rgqj" width="4" height="17" viewBox="0 0 4 17" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 2C4 3.10457 3.10457 4 2 4C0.89543 4 0 3.10457 0 2C0 0.89543 0.89543 0 2 0C3.10457 0 4 0.89543 4 2Z" fill="#716C66"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M2 6C3.10457 6 4 6.89543 4 8L4 14.8182C4 15.9228 3.10457 16.8182 2 16.8182C0.895431 16.8182 0 15.9228 0 14.8182L0 8C0 6.89543 0.895431 6 2 6Z" fill="#716C66"></path></svg></div></div> <div class="cnt svelte-e6rgqj">0/5</div></nav></div></body></html>
+        }</style> <div id="modal" class="svelte-1ska45j"><div class="cnt svelte-1ska45j"><div class="bg-dark svelte-1ska45j"></div> <div class="bg-light svelte-1ska45j"></div> <article class="svelte-1ska45j"><p class="svelte-1ska45j">You found a very pale and weird looking man! He looks like he works with computers.</p></article> <div class="button-close svelte-1ska45j inactive"><div class="interactive svelte-q6veeq" tabindex="0"><svg width="14" height="13" viewBox="0 0 14 13" fill="none" xmlns="http://www.w3.org/2000/svg" class="svelte-1ska45j"><path d="M0.953544 1.39654C1.48018 0.757055 2.42551 0.665571 3.065 1.19221L12.2188 8.7306C12.8583 9.25724 12.9497 10.2026 12.4231 10.8421C11.8965 11.4815 10.9511 11.573 10.3116 11.0464L1.15788 3.508C0.51839 2.98136 0.426906 2.03603 0.953544 1.39654Z" fill="#938D82"></path><path d="M12.0486 1.06065C12.6344 1.64643 12.6344 2.59618 12.0486 3.18197L3.66352 11.567C3.07774 12.1528 2.12799 12.1528 1.5422 11.567C0.956417 10.9812 0.956417 10.0315 1.5422 9.44572L9.92727 1.06065C10.5131 0.474861 11.4628 0.474861 12.0486 1.06065Z" fill="#938D82"></path></svg></div></div></div></div> <div id="info" class="svelte-183noqb"><div class="close-hit svelte-183noqb"></div> <div class="cnt svelte-183noqb"><div class="bg-dark svelte-183noqb"></div> <div class="bg-light svelte-183noqb"></div> <article class="svelte-183noqb"><h1 class="svelte-183noqb">Summer Afternoon</h1> <p class="svelte-183noqb">This is a web experiment I made to practice some procedural 3D art. There are 5 secrets hidden across it. I hope you can find them!</p><p class="svelte-183noqb">Thanks to Ana and Michael for their tips.</p><p class="svelte-183noqb"><a href="https://vlucendo.com" rel="noreferrer" target="_blank" class="link2">Vicente</a></p></article> <div class="button-close svelte-183noqb inactive"><div class="interactive svelte-q6veeq" tabindex="0"><svg width="14" height="13" viewBox="0 0 14 13" fill="none" xmlns="http://www.w3.org/2000/svg" class="svelte-183noqb"><path d="M0.953544 1.39654C1.48018 0.757055 2.42551 0.665571 3.065 1.19221L12.2188 8.7306C12.8583 9.25724 12.9497 10.2026 12.4231 10.8421C11.8965 11.4815 10.9511 11.573 10.3116 11.0464L1.15788 3.508C0.51839 2.98136 0.426906 2.03603 0.953544 1.39654Z" fill="#938D82"></path><path d="M12.0486 1.06065C12.6344 1.64643 12.6344 2.59618 12.0486 3.18197L3.66352 11.567C3.07774 12.1528 2.12799 12.1528 1.5422 11.567C0.956417 10.9812 0.956417 10.0315 1.5422 9.44572L9.92727 1.06065C10.5131 0.474861 11.4628 0.474861 12.0486 1.06065Z" fill="#938D82"></path></svg></div></div></div></div> <nav class="svelte-e6rgqj inactive"><div class="button svelte-j3ei05"><div class="interactive svelte-q6veeq" tabindex="0"><svg class="sound svelte-e6rgqj" width="17" height="13" viewBox="0 0 17 13" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10.1891 0.227726L6.12965 3.33204H4.16819C3.65646 3.33204 3.23005 3.74143 3.23005 4.27018V8.65375C3.23005 8.81868 3.27258 8.97476 3.34792 9.11054L0.815582 10.9067C0.36511 11.2262 0.25895 11.8504 0.578469 12.3009C0.897988 12.7514 1.52219 12.8576 1.97266 12.538L6.12627 9.59189H6.1468L6.17341 9.61233L11.929 5.52989V5.47601L15.623 2.85588C16.0735 2.53637 16.1796 1.91216 15.8601 1.46169C15.5406 1.01122 14.9164 0.905058 14.4659 1.22458L11.929 3.02399V1.08062C11.9119 0.176617 10.8886 -0.318087 10.1892 0.227787L10.1891 0.227726ZM11.929 7.98191L7.83329 10.887L10.1892 12.6962C10.8886 13.2421 11.929 12.7304 11.929 11.8434V7.98191Z" fill="#716C66"></path></svg></div></div> <div class="button svelte-j3ei05"><div class="interactive svelte-q6veeq" tabindex="0"><div class="color-square svelte-e6rgqj" style="background-color: rgb(151, 117, 173);"></div></div></div> <div class="button svelte-j3ei05"><div class="interactive svelte-q6veeq" tabindex="0"><svg class="info svelte-e6rgqj" width="4" height="17" viewBox="0 0 4 17" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 2C4 3.10457 3.10457 4 2 4C0.89543 4 0 3.10457 0 2C0 0.89543 0.89543 0 2 0C3.10457 0 4 0.89543 4 2Z" fill="#716C66"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M2 6C3.10457 6 4 6.89543 4 8L4 14.8182C4 15.9228 3.10457 16.8182 2 16.8182C0.895431 16.8182 0 15.9228 0 14.8182L0 8C0 6.89543 0.895431 6 2 6Z" fill="#716C66"></path></svg></div></div> <div class="cnt svelte-e6rgqj">0/5</div></nav><div id="loader"><h1 class="" style="animation: 750ms linear 0ms both __svelte_3041017073_0;">Summer<br>Afternoon</h1> <div class="spinner" style="--spin-duration: 2.5s; animation: 750ms linear 0ms both __svelte_3041017073_0;"><svg viewBox="0 0 66 66" xmlns="http://www.w3.org/2000/svg"><circle class="path" fill="none" stroke-width="7" stroke-linecap="round" cx="33" cy="33" r="29"></circle></svg></div> <style>/* js */
+        div#loader {
+            display: flex;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+
+            flex-direction: column;
+            flex-wrap: nowrap;
+            justify-content: center;
+            align-items: center;
+            align-content: center;
+        }
+
+        div#loader h1 {
+            font-family: var(--default-font);
+            font-weight: normal;
+            text-align: center;
+            font-size: 50px;
+            line-height: 0.8em;
+            margin: 0 0 20px 0;
+            color: #BDBCB8;
+
+        }
+
+        div#loader h1.fallback {
+            line-height: 0.95em;
+            font-size: 42px;
+        }
+
+        div#loader .spinner {
+            width: 54px;
+            height: 54px;
+        }
+
+        div#loader svg {
+            display: block;
+            position: relative;
+            width: 100%;
+            height: 100%;;
+
+            margin-bottom: 20px;
+            will-change: opacity;
+
+            animation: loaedrrotator var(--spin-duration) linear infinite;
+        }
+
+        div#loader svg .path {
+            stroke: #BDBCB8;
+            stroke-dasharray: 187;
+            stroke-dashoffset: 0;
+            transform-origin: center;
+            animation: loaderdash var(--spin-duration) ease-in-out infinite;
+        }
+
+        @keyframes loaedrrotator {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(270deg); }
+        }
+
+        @keyframes loaderdash {
+            0% { stroke-dashoffset: 187; }
+            50% {
+                stroke-dashoffset: 46.75;
+                transform: rotate(135deg);
+            }
+            100% {
+                stroke-dashoffset: 187;
+                transform: rotate(450deg);
+            }
+        }</style></div></div></body></html>

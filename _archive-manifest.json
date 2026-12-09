@@ -1,17 +1,27 @@
 {
-  "archivedAt": "2026-12-08T14:38:51.928Z",
+  "tool": "Site Archiver v3",
+  "archivedAt": "2026-12-09T11:31:03.543Z",
   "sourceUrl": "https://summer-afternoon.vlucendo.com/",
   "origin": "https://summer-afternoon.vlucendo.com",
+  "scope": "unlimited",
+  "options": {
+    "splitBytes": 0,
+    "concurrency": 6,
+    "deflate": true
+  },
   "partial": false,
-  "totalFilesSaved": 93,
-  "totalFolders": 9,
-  "totalSkipped": 3,
-  "totalBytes": 18547874,
+  "entryPoint": "index.html",
+  "totals": {
+    "files": 91,
+    "folders": 9,
+    "skipped": 3,
+    "bytes": 15423432
+  },
   "folders": [
     {
       "folder": "/ (root)",
-      "files": 1,
-      "bytes": 7227
+      "files": 2,
+      "bytes": 9570
     },
     {
       "folder": "assets/",
@@ -35,8 +45,8 @@
     },
     {
       "folder": "assets/images/",
-      "files": 17,
-      "bytes": 8411924
+      "files": 15,
+      "bytes": 5285615
     },
     {
       "folder": "assets/images/controls/",
@@ -54,6 +64,469 @@
       "bytes": 342007
     }
   ],
+  "files": [
+    {
+      "path": "_README.txt",
+      "url": "",
+      "bytes": 476
+    },
+    {
+      "path": "assets/App3D-69d7dffb.css",
+      "url": "https://summer-afternoon.vlucendo.com/assets/App3D-69d7dffb.css",
+      "bytes": 7068
+    },
+    {
+      "path": "assets/App3D-baa90e0a.js",
+      "url": "https://summer-afternoon.vlucendo.com/assets/App3D-baa90e0a.js",
+      "bytes": 1502870
+    },
+    {
+      "path": "assets/audio/beach.mp3",
+      "url": "https://summer-afternoon.vlucendo.com/assets/audio/beach.mp3",
+      "bytes": 470784
+    },
+    {
+      "path": "assets/audio/click1.mp3",
+      "url": "https://summer-afternoon.vlucendo.com/assets/audio/click1.mp3",
+      "bytes": 1728
+    },
+    {
+      "path": "assets/audio/footsteps.mp3",
+      "url": "https://summer-afternoon.vlucendo.com/assets/audio/footsteps.mp3",
+      "bytes": 53856
+    },
+    {
+      "path": "assets/audio/forest.mp3",
+      "url": "https://summer-afternoon.vlucendo.com/assets/audio/forest.mp3",
+      "bytes": 747311
+    },
+    {
+      "path": "assets/audio/song.mp3",
+      "url": "https://summer-afternoon.vlucendo.com/assets/audio/song.mp3",
+      "bytes": 1815552
+    },
+    {
+      "path": "assets/favicon16-6f28cc4a.png",
+      "url": "https://summer-afternoon.vlucendo.com/assets/favicon16-6f28cc4a.png",
+      "bytes": 395
+    },
+    {
+      "path": "assets/favicon32-e817b074.png",
+      "url": "https://summer-afternoon.vlucendo.com/assets/favicon32-e817b074.png",
+      "bytes": 639
+    },
+    {
+      "path": "assets/fonts/Stylish-Regular.woff",
+      "url": "https://summer-afternoon.vlucendo.com/assets/fonts/Stylish-Regular.woff",
+      "bytes": 2668908
+    },
+    {
+      "path": "assets/fonts/Stylish-Regular.woff2",
+      "url": "https://summer-afternoon.vlucendo.com/assets/fonts/Stylish-Regular.woff2",
+      "bytes": 957736
+    },
+    {
+      "path": "assets/geometries/alien-bones.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/alien-bones.bin",
+      "bytes": 607
+    },
+    {
+      "path": "assets/geometries/alien-chill.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/alien-chill.bin",
+      "bytes": 47933
+    },
+    {
+      "path": "assets/geometries/alien.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/alien.bin",
+      "bytes": 17805
+    },
+    {
+      "path": "assets/geometries/bird.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/bird.bin",
+      "bytes": 8170
+    },
+    {
+      "path": "assets/geometries/birds-curve.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/birds-curve.bin",
+      "bytes": 668
+    },
+    {
+      "path": "assets/geometries/blockers1.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/blockers1.bin",
+      "bytes": 3750
+    },
+    {
+      "path": "assets/geometries/blockers2.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/blockers2.bin",
+      "bytes": 1100
+    },
+    {
+      "path": "assets/geometries/bush-instances.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/bush-instances.bin",
+      "bytes": 1442
+    },
+    {
+      "path": "assets/geometries/bush-lod2.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/bush-lod2.bin",
+      "bytes": 1893
+    },
+    {
+      "path": "assets/geometries/bush-lod3.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/bush-lod3.bin",
+      "bytes": 1245
+    },
+    {
+      "path": "assets/geometries/bush.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/bush.bin",
+      "bytes": 2491
+    },
+    {
+      "path": "assets/geometries/cats-anim.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/cats-anim.bin",
+      "bytes": 2754
+    },
+    {
+      "path": "assets/geometries/cats-bones.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/cats-bones.bin",
+      "bytes": 310
+    },
+    {
+      "path": "assets/geometries/cats.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/cats.bin",
+      "bytes": 16909
+    },
+    {
+      "path": "assets/geometries/collider.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/collider.bin",
+      "bytes": 202213
+    },
+    {
+      "path": "assets/geometries/gossip.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/gossip.bin",
+      "bytes": 14059
+    },
+    {
+      "path": "assets/geometries/grass-instances.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/grass-instances.bin",
+      "bytes": 40629
+    },
+    {
+      "path": "assets/geometries/grass.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/grass.bin",
+      "bytes": 242
+    },
+    {
+      "path": "assets/geometries/house1.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/house1.bin",
+      "bytes": 16763
+    },
+    {
+      "path": "assets/geometries/house2.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/house2.bin",
+      "bytes": 10307
+    },
+    {
+      "path": "assets/geometries/house3.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/house3.bin",
+      "bytes": 18784
+    },
+    {
+      "path": "assets/geometries/kid-air.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/kid-air.bin",
+      "bytes": 3627
+    },
+    {
+      "path": "assets/geometries/kid-bones.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/kid-bones.bin",
+      "bytes": 555
+    },
+    {
+      "path": "assets/geometries/kid-bored.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/kid-bored.bin",
+      "bytes": 9355
+    },
+    {
+      "path": "assets/geometries/kid-idle.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/kid-idle.bin",
+      "bytes": 34088
+    },
+    {
+      "path": "assets/geometries/kid-run.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/kid-run.bin",
+      "bytes": 3855
+    },
+    {
+      "path": "assets/geometries/kid.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/kid.bin",
+      "bytes": 38594
+    },
+    {
+      "path": "assets/geometries/lightpost.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/lightpost.bin",
+      "bytes": 2676
+    },
+    {
+      "path": "assets/geometries/lightposts-instances.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/lightposts-instances.bin",
+      "bytes": 428
+    },
+    {
+      "path": "assets/geometries/lightposts-wires.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/lightposts-wires.bin",
+      "bytes": 2877
+    },
+    {
+      "path": "assets/geometries/machine-instances.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/machine-instances.bin",
+      "bytes": 330
+    },
+    {
+      "path": "assets/geometries/machine.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/machine.bin",
+      "bytes": 4718
+    },
+    {
+      "path": "assets/geometries/palmtree-instances.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/palmtree-instances.bin",
+      "bytes": 494
+    },
+    {
+      "path": "assets/geometries/palmtree-lod2.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/palmtree-lod2.bin",
+      "bytes": 3376
+    },
+    {
+      "path": "assets/geometries/palmtree.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/palmtree.bin",
+      "bytes": 5959
+    },
+    {
+      "path": "assets/geometries/parasol.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/parasol.bin",
+      "bytes": 4699
+    },
+    {
+      "path": "assets/geometries/rock1-instances.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/rock1-instances.bin",
+      "bytes": 614
+    },
+    {
+      "path": "assets/geometries/rock1-lod2.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/rock1-lod2.bin",
+      "bytes": 745
+    },
+    {
+      "path": "assets/geometries/rock1.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/rock1.bin",
+      "bytes": 1023
+    },
+    {
+      "path": "assets/geometries/rock2-instances.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/rock2-instances.bin",
+      "bytes": 694
+    },
+    {
+      "path": "assets/geometries/rock2-lod2.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/rock2-lod2.bin",
+      "bytes": 443
+    },
+    {
+      "path": "assets/geometries/rock2.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/rock2.bin",
+      "bytes": 619
+    },
+    {
+      "path": "assets/geometries/sandcastles1.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/sandcastles1.bin",
+      "bytes": 6026
+    },
+    {
+      "path": "assets/geometries/sandcastles2.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/sandcastles2.bin",
+      "bytes": 11258
+    },
+    {
+      "path": "assets/geometries/sign.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/sign.bin",
+      "bytes": 5963
+    },
+    {
+      "path": "assets/geometries/skydome.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/skydome.bin",
+      "bytes": 2329
+    },
+    {
+      "path": "assets/geometries/sloth-anim.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/sloth-anim.bin",
+      "bytes": 34764
+    },
+    {
+      "path": "assets/geometries/sloth-bones.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/sloth-bones.bin",
+      "bytes": 673
+    },
+    {
+      "path": "assets/geometries/sloth.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/sloth.bin",
+      "bytes": 24340
+    },
+    {
+      "path": "assets/geometries/terrain.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/terrain.bin",
+      "bytes": 29725
+    },
+    {
+      "path": "assets/geometries/tree-instances.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/tree-instances.bin",
+      "bytes": 1379
+    },
+    {
+      "path": "assets/geometries/tree-lod2.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/tree-lod2.bin",
+      "bytes": 6511
+    },
+    {
+      "path": "assets/geometries/tree-lod3.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/tree-lod3.bin",
+      "bytes": 4468
+    },
+    {
+      "path": "assets/geometries/tree.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/tree.bin",
+      "bytes": 7651
+    },
+    {
+      "path": "assets/geometries/ufo.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/ufo.bin",
+      "bytes": 12347
+    },
+    {
+      "path": "assets/geometries/warehouse1.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/warehouse1.bin",
+      "bytes": 5381
+    },
+    {
+      "path": "assets/geometries/warehouse2.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/warehouse2.bin",
+      "bytes": 5264
+    },
+    {
+      "path": "assets/geometries/warehouse3.bin",
+      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/warehouse3.bin",
+      "bytes": 7911
+    },
+    {
+      "path": "assets/images/clouds_top-highq.png",
+      "url": "https://summer-afternoon.vlucendo.com/assets/images/clouds_top-highq.png",
+      "bytes": 3012759
+    },
+    {
+      "path": "assets/images/clouds_top.ktx2",
+      "url": "https://summer-afternoon.vlucendo.com/assets/images/clouds_top.ktx2",
+      "bytes": 217197
+    },
+    {
+      "path": "assets/images/controls/circles.png",
+      "url": "https://summer-afternoon.vlucendo.com/assets/images/controls/circles.png",
+      "bytes": 309610
+    },
+    {
+      "path": "assets/images/gossip.ktx2",
+      "url": "https://summer-afternoon.vlucendo.com/assets/images/gossip.ktx2",
+      "bytes": 62865
+    },
+    {
+      "path": "assets/images/grass-patches-highq.ktx2",
+      "url": "https://summer-afternoon.vlucendo.com/assets/images/grass-patches-highq.ktx2",
+      "bytes": 55603
+    },
+    {
+      "path": "assets/images/lut.CUBE_1.LUT.ktx2",
+      "url": "https://summer-afternoon.vlucendo.com/assets/images/lut.CUBE_1.LUT.ktx2",
+      "bytes": 575216
+    },
+    {
+      "path": "assets/images/masks.ktx2",
+      "url": "https://summer-afternoon.vlucendo.com/assets/images/masks.ktx2",
+      "bytes": 164212
+    },
+    {
+      "path": "assets/images/ramps.png",
+      "url": "https://summer-afternoon.vlucendo.com/assets/images/ramps.png",
+      "bytes": 12044
+    },
+    {
+      "path": "assets/images/sea1-normal-highq.ktx2",
+      "url": "https://summer-afternoon.vlucendo.com/assets/images/sea1-normal-highq.ktx2",
+      "bytes": 286061
+    },
+    {
+      "path": "assets/images/sky-srgb-highq.png",
+      "url": "https://summer-afternoon.vlucendo.com/assets/images/sky-srgb-highq.png",
+      "bytes": 117536
+    },
+    {
+      "path": "assets/images/skyflow-highq.ktx2",
+      "url": "https://summer-afternoon.vlucendo.com/assets/images/skyflow-highq.ktx2",
+      "bytes": 83939
+    },
+    {
+      "path": "assets/images/social.jpg",
+      "url": "https://summer-afternoon.vlucendo.com/assets/images/social.jpg",
+      "bytes": 107291
+    },
+    {
+      "path": "assets/images/terrain-details-highq.png",
+      "url": "https://summer-afternoon.vlucendo.com/assets/images/terrain-details-highq.png",
+      "bytes": 77703
+    },
+    {
+      "path": "assets/images/terrain-noises-highq.png",
+      "url": "https://summer-afternoon.vlucendo.com/assets/images/terrain-noises-highq.png",
+      "bytes": 142659
+    },
+    {
+      "path": "assets/images/terrain-road-highq.png",
+      "url": "https://summer-afternoon.vlucendo.com/assets/images/terrain-road-highq.png",
+      "bytes": 29189
+    },
+    {
+      "path": "assets/images/transition-intro.jpg",
+      "url": "https://summer-afternoon.vlucendo.com/assets/images/transition-intro.jpg",
+      "bytes": 341341
+    },
+    {
+      "path": "assets/index-a62100c2.js",
+      "url": "https://summer-afternoon.vlucendo.com/assets/index-a62100c2.js",
+      "bytes": 14453
+    },
+    {
+      "path": "assets/libs/basis/basis_transcoder.js",
+      "url": "https://summer-afternoon.vlucendo.com/assets/libs/basis/basis_transcoder.js",
+      "bytes": 67059
+    },
+    {
+      "path": "assets/libs/basis/basis_transcoder.wasm",
+      "url": "https://summer-afternoon.vlucendo.com/assets/libs/basis/basis_transcoder.wasm",
+      "bytes": 472914
+    },
+    {
+      "path": "assets/libs/draco/draco_decoder.wasm",
+      "url": "https://summer-afternoon.vlucendo.com/assets/libs/draco/draco_decoder.wasm",
+      "bytes": 283091
+    },
+    {
+      "path": "assets/libs/draco/draco_wasm_wrapper.js",
+      "url": "https://summer-afternoon.vlucendo.com/assets/libs/draco/draco_wasm_wrapper.js",
+      "bytes": 58916
+    },
+    {
+      "path": "index.html",
+      "url": "https://summer-afternoon.vlucendo.com/",
+      "bytes": 9094
+    }
+  ],
+  "filesTruncated": false,
   "skipped": [
     {
       "url": "https://summer-afternoon.vlucendo.com/assets/uv/uvchecker-srgb.png",
