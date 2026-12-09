@@ -1,0 +1,8 @@
+"use strict";this.default_BardChatUi=this.default_BardChatUi||{};(function(_){var window=this;
+try{
+_.Sc("JKGJfb");
+_.Mfi=class{constructor(){this.j$h="Thinking it through\u2026"}};_.Mfi.Fa=function(a){return new (a||_.Mfi)};_.Mfi.Ya=_.rx({type:_.Mfi,Ta:[["optimistic-steering-thinking"]],Wa:4,Xa:1,Za:[["role","status","aria-live","polite",1,"thinking-header"],["aria-hidden","true"],[1,"gds-body-l"]],template:function(a,b){a&1&&(_.H(0,"div",0),_.K(1,"thinking-dots-animation",1),_.H(2,"span",2),_.R(3),_.I()());a&2&&(_.A(3),_.vy(b.j$h))},dependencies:[_.m0],styles:["[_nghost-%COMP%]{display:-webkit-box;display:-webkit-flex;display:-moz-box;display:-ms-flexbox;display:flex;-webkit-box-orient:vertical;-webkit-box-direction:normal;-webkit-flex-direction:column;-moz-box-orient:vertical;-moz-box-direction:normal;-ms-flex-direction:column;flex-direction:column;max-width:var(--%NS%bard-chat-window-max-width-default,760px);width:100%;margin-block:0 var(--%NS%gem-sys-spacing--l)}.enable-extended-and-xl-grid   [_nghost-%COMP%]{max-width:708px;width:100%;margin-inline:auto}@container chat-area (max-width: 756px){.enable-extended-and-xl-grid   [_nghost-%COMP%]{width:calc(100% - var(--%NS%gem-sys-spacing--xxl)*2);margin-inline:var(--%NS%gem-sys-spacing--xxl)}}.thinking-header[_ngcontent-%COMP%]{display:-webkit-inline-box;display:-webkit-inline-flex;display:-moz-inline-box;display:-ms-inline-flexbox;display:inline-flex;-webkit-box-align:center;-webkit-align-items:center;-moz-box-align:center;-ms-flex-align:center;align-items:center;gap:var(--%NS%gem-sys-spacing--s);-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}"]});
+_.Tc();
+}catch(e){_._DumpException(e)}
+}).call(this,this.default_BardChatUi);
+// Google Inc.
