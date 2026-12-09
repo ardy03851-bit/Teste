@@ -1,12 +1,12 @@
 Site Archiver v3 — offline archive
-Source : https://gemini.google.com/app
-Generated : 2026-12-09T11:39:21.660Z
-Entry point : app/index.html
+Source : https://novelfull.com/
+Generated : 2026-12-09T13:15:16.313Z
+Entry point : index.html
 
 1. Unzip this archive.
-2. Open "app/index.html" in a browser — pages work fully offline.
+2. Open "index.html" in a browser — pages work fully offline.
 3. Folder structure and file names mirror the original site exactly.
 4. "_archive-manifest.json" lists every saved file, folder and skipped URL.
 
-Saved : 290 files in 79 folders (33.17 MB)
-Skipped : 42 (usually CORS-protected third-party hosts)
+Saved : 261 files in 30 folders (13.59 MB)
+Skipped : 4 (usually CORS-protected third-party hosts)
