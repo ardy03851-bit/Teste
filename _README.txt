@@ -1,6 +1,6 @@
 Site Archiver v3 — offline archive
-Source : https://summer-afternoon.vlucendo.com/
-Generated : 2026-12-09T11:31:03.477Z
+Source : https://neumorphism.io/#e0e0e0
+Generated : 2026-12-09T11:35:10.334Z
 Entry point : index.html
 
 1. Unzip this archive.
@@ -8,5 +8,5 @@ Entry point : index.html
 3. Folder structure and file names mirror the original site exactly.
 4. "_archive-manifest.json" lists every saved file, folder and skipped URL.
 
-Saved : 91 files in 9 folders (14.71 MB)
-Skipped : 3 (usually CORS-protected third-party hosts)
+Saved : 138 files in 10 folders (5.99 MB)
+Skipped : 1 (usually CORS-protected third-party hosts)

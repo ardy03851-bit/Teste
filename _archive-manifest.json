@@ -1,8 +1,8 @@
 {
   "tool": "Site Archiver v3",
-  "archivedAt": "2026-12-09T11:31:03.543Z",
-  "sourceUrl": "https://summer-afternoon.vlucendo.com/",
-  "origin": "https://summer-afternoon.vlucendo.com",
+  "archivedAt": "2026-12-09T11:35:10.337Z",
+  "sourceUrl": "https://neumorphism.io/#e0e0e0",
+  "origin": "https://neumorphism.io",
   "scope": "unlimited",
   "options": {
     "splitBytes": 0,
@@ -12,533 +12,765 @@
   "partial": false,
   "entryPoint": "index.html",
   "totals": {
-    "files": 91,
-    "folders": 9,
-    "skipped": 3,
-    "bytes": 15423432
+    "files": 138,
+    "folders": 10,
+    "skipped": 1,
+    "bytes": 6280589
   },
   "folders": [
     {
-      "folder": "/ (root)",
-      "files": 2,
-      "bytes": 9570
-    },
-    {
-      "folder": "assets/",
-      "files": 5,
-      "bytes": 1525425
-    },
-    {
-      "folder": "assets/audio/",
-      "files": 5,
-      "bytes": 3089231
-    },
-    {
-      "folder": "assets/fonts/",
-      "files": 2,
-      "bytes": 3626644
-    },
-    {
-      "folder": "assets/geometries/",
-      "files": 58,
-      "bytes": 695833
-    },
-    {
-      "folder": "assets/images/",
-      "files": 15,
-      "bytes": 5285615
-    },
-    {
-      "folder": "assets/images/controls/",
+      "folder": "_external/analytics.pixelgalaxies.io/",
       "files": 1,
-      "bytes": 309610
+      "bytes": 4595
     },
     {
-      "folder": "assets/libs/basis/",
-      "files": 2,
-      "bytes": 539973
+      "folder": "_external/api.github.com/search/",
+      "files": 1,
+      "bytes": 6483
     },
     {
-      "folder": "assets/libs/draco/",
-      "files": 2,
-      "bytes": 342007
+      "folder": "_external/fonts.googleapis.com/",
+      "files": 1,
+      "bytes": 104160
+    },
+    {
+      "folder": "_external/fonts.gstatic.com/s/notosansjp/v57/",
+      "files": 124,
+      "bytes": 5470704
+    },
+    {
+      "folder": "_external/imagedelivery.net/KMb5EadhEKC1gAE0LkjL1g/c802e23e-4d13-44ef-a2fe-46c467571900/",
+      "files": 1,
+      "bytes": 69021
+    },
+    {
+      "folder": "_external/imagedelivery.net/KMb5EadhEKC1gAE0LkjL1g/cb814b9d-45f8-46f5-3108-91e511990200/",
+      "files": 1,
+      "bytes": 52247
+    },
+    {
+      "folder": "_external/uiverse.io/resource/",
+      "files": 1,
+      "bytes": 33388
+    },
+    {
+      "folder": "/ (root)",
+      "files": 7,
+      "bytes": 229941
+    },
+    {
+      "folder": "static/css/",
+      "files": 1,
+      "bytes": 27477
+    },
+    {
+      "folder": "static/js/",
+      "files": 1,
+      "bytes": 272020
     }
   ],
   "files": [
     {
+      "path": "_external/analytics.pixelgalaxies.io/script.js",
+      "url": "https://analytics.pixelgalaxies.io/script.js",
+      "bytes": 4595
+    },
+    {
+      "path": "_external/api.github.com/search/repositories_q-repo_adamgiebl_neumorphism.json",
+      "url": "https://api.github.com/search/repositories?q=repo:adamgiebl/neumorphism",
+      "bytes": 6483
+    },
+    {
+      "path": "_external/fonts.googleapis.com/css2_family-Noto-Sans-JP_wght@100..900_display-swap.css",
+      "url": "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap",
+      "bytes": 104160
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.0.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.0.woff2",
+      "bytes": 83396
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.1.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.1.woff2",
+      "bytes": 70792
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.10.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.10.woff2",
+      "bytes": 78196
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.100.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.100.woff2",
+      "bytes": 22872
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.101.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.101.woff2",
+      "bytes": 18308
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.102.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.102.woff2",
+      "bytes": 20812
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.103.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.103.woff2",
+      "bytes": 18360
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.104.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.104.woff2",
+      "bytes": 19984
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.105.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.105.woff2",
+      "bytes": 18940
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.106.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.106.woff2",
+      "bytes": 23860
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.107.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.107.woff2",
+      "bytes": 18780
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.108.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.108.woff2",
+      "bytes": 21444
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.109.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.109.woff2",
+      "bytes": 16524
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.11.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.11.woff2",
+      "bytes": 76948
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.110.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.110.woff2",
+      "bytes": 17780
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.111.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.111.woff2",
+      "bytes": 18860
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.112.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.112.woff2",
+      "bytes": 17348
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.113.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.113.woff2",
+      "bytes": 16488
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.114.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.114.woff2",
+      "bytes": 16632
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.115.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.115.woff2",
+      "bytes": 19704
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.116.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.116.woff2",
+      "bytes": 17320
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.117.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.117.woff2",
+      "bytes": 13004
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.118.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.118.woff2",
+      "bytes": 18284
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.119.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.119.woff2",
+      "bytes": 78868
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.12.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.12.woff2",
+      "bytes": 69880
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.13.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.13.woff2",
+      "bytes": 75868
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.14.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.14.woff2",
+      "bytes": 74228
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.15.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.15.woff2",
+      "bytes": 82476
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.16.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.16.woff2",
+      "bytes": 71040
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.17.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.17.woff2",
+      "bytes": 85040
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.18.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.18.woff2",
+      "bytes": 80656
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.19.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.19.woff2",
+      "bytes": 89328
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.2.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.2.woff2",
+      "bytes": 32012
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.20.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.20.woff2",
+      "bytes": 64300
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.21.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.21.woff2",
+      "bytes": 74556
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.22.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.22.woff2",
+      "bytes": 79600
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.23.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.23.woff2",
+      "bytes": 80156
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.24.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.24.woff2",
+      "bytes": 84976
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.25.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.25.woff2",
+      "bytes": 81892
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.26.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.26.woff2",
+      "bytes": 69800
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.27.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.27.woff2",
+      "bytes": 65448
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.28.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.28.woff2",
+      "bytes": 72788
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.29.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.29.woff2",
+      "bytes": 79460
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.3.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.3.woff2",
+      "bytes": 43328
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.30.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.30.woff2",
+      "bytes": 82712
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.31.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.31.woff2",
+      "bytes": 89156
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.32.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.32.woff2",
+      "bytes": 76428
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.33.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.33.woff2",
+      "bytes": 66156
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.34.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.34.woff2",
+      "bytes": 88188
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.35.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.35.woff2",
+      "bytes": 73564
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.36.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.36.woff2",
+      "bytes": 65628
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.37.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.37.woff2",
+      "bytes": 76116
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.38.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.38.woff2",
+      "bytes": 70260
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.39.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.39.woff2",
+      "bytes": 75648
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.4.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.4.woff2",
+      "bytes": 76860
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.40.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.40.woff2",
+      "bytes": 65700
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.41.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.41.woff2",
+      "bytes": 79284
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.42.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.42.woff2",
+      "bytes": 66004
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.43.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.43.woff2",
+      "bytes": 72232
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.44.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.44.woff2",
+      "bytes": 74328
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.45.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.45.woff2",
+      "bytes": 69136
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.46.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.46.woff2",
+      "bytes": 60072
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.47.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.47.woff2",
+      "bytes": 70824
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.48.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.48.woff2",
+      "bytes": 74796
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.49.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.49.woff2",
+      "bytes": 62424
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.5.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.5.woff2",
+      "bytes": 90656
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.50.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.50.woff2",
+      "bytes": 60480
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.51.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.51.woff2",
+      "bytes": 57572
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.52.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.52.woff2",
+      "bytes": 74576
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.53.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.53.woff2",
+      "bytes": 38308
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.54.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.54.woff2",
+      "bytes": 31004
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.55.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.55.woff2",
+      "bytes": 42212
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.56.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.56.woff2",
+      "bytes": 37356
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.57.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.57.woff2",
+      "bytes": 10496
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.58.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.58.woff2",
+      "bytes": 25136
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.59.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.59.woff2",
+      "bytes": 19736
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.6.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.6.woff2",
+      "bytes": 92720
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.60.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.60.woff2",
+      "bytes": 25308
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.61.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.61.woff2",
+      "bytes": 21836
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.62.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.62.woff2",
+      "bytes": 21452
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.63.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.63.woff2",
+      "bytes": 21076
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.64.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.64.woff2",
+      "bytes": 27272
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.65.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.65.woff2",
+      "bytes": 22128
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.66.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.66.woff2",
+      "bytes": 20884
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.67.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.67.woff2",
+      "bytes": 19432
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.68.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.68.woff2",
+      "bytes": 23448
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.69.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.69.woff2",
+      "bytes": 20960
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.7.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.7.woff2",
+      "bytes": 86484
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.70.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.70.woff2",
+      "bytes": 21672
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.71.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.71.woff2",
+      "bytes": 22172
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.72.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.72.woff2",
+      "bytes": 22872
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.73.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.73.woff2",
+      "bytes": 21892
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.74.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.74.woff2",
+      "bytes": 20764
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.75.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.75.woff2",
+      "bytes": 21752
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.76.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.76.woff2",
+      "bytes": 20532
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.77.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.77.woff2",
+      "bytes": 19668
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.78.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.78.woff2",
+      "bytes": 23080
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.79.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.79.woff2",
+      "bytes": 22296
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.8.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.8.woff2",
+      "bytes": 81384
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.80.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.80.woff2",
+      "bytes": 20356
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.81.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.81.woff2",
+      "bytes": 20020
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.82.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.82.woff2",
+      "bytes": 21580
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.83.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.83.woff2",
+      "bytes": 21232
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.84.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.84.woff2",
+      "bytes": 21164
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.85.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.85.woff2",
+      "bytes": 19096
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.86.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.86.woff2",
+      "bytes": 19252
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.87.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.87.woff2",
+      "bytes": 22200
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.88.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.88.woff2",
+      "bytes": 19724
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.89.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.89.woff2",
+      "bytes": 20220
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.9.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.9.woff2",
+      "bytes": 78216
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.90.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.90.woff2",
+      "bytes": 22036
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.91.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.91.woff2",
+      "bytes": 21924
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.92.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.92.woff2",
+      "bytes": 21096
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.93.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.93.woff2",
+      "bytes": 19512
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.94.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.94.woff2",
+      "bytes": 22068
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.95.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.95.woff2",
+      "bytes": 20220
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.96.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.96.woff2",
+      "bytes": 22204
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.97.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.97.woff2",
+      "bytes": 19948
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.98.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.98.woff2",
+      "bytes": 20956
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.99.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.99.woff2",
+      "bytes": 21616
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFYwQgP-FVthw.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFYwQgP-FVthw.woff2",
+      "bytes": 24648
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFYxQgP-FVth9IU.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFYxQgP-FVth9IU.woff2",
+      "bytes": 9820
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFYzggP-FVth9IU.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFYzggP-FVth9IU.woff2",
+      "bytes": 8948
+    },
+    {
+      "path": "_external/fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFYzwgP-FVth9IU.woff2",
+      "url": "https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFYzwgP-FVth9IU.woff2",
+      "bytes": 8180
+    },
+    {
+      "path": "_external/imagedelivery.net/KMb5EadhEKC1gAE0LkjL1g/c802e23e-4d13-44ef-a2fe-46c467571900/public.png",
+      "url": "https://imagedelivery.net/KMb5EadhEKC1gAE0LkjL1g/c802e23e-4d13-44ef-a2fe-46c467571900/public",
+      "bytes": 69021
+    },
+    {
+      "path": "_external/imagedelivery.net/KMb5EadhEKC1gAE0LkjL1g/cb814b9d-45f8-46f5-3108-91e511990200/public.png",
+      "url": "https://imagedelivery.net/KMb5EadhEKC1gAE0LkjL1g/cb814b9d-45f8-46f5-3108-91e511990200/public",
+      "bytes": 52247
+    },
+    {
+      "path": "_external/uiverse.io/resource/neumorphism-elements.json",
+      "url": "https://uiverse.io/resource/neumorphism-elements",
+      "bytes": 33388
+    },
+    {
       "path": "_README.txt",
       "url": "",
-      "bytes": 476
+      "bytes": 469
     },
     {
-      "path": "assets/App3D-69d7dffb.css",
-      "url": "https://summer-afternoon.vlucendo.com/assets/App3D-69d7dffb.css",
-      "bytes": 7068
+      "path": "android-chrome-192x192.png",
+      "url": "https://neumorphism.io/android-chrome-192x192.png",
+      "bytes": 3124
     },
     {
-      "path": "assets/App3D-baa90e0a.js",
-      "url": "https://summer-afternoon.vlucendo.com/assets/App3D-baa90e0a.js",
-      "bytes": 1502870
+      "path": "apple-touch-icon.png",
+      "url": "https://neumorphism.io/apple-touch-icon.png",
+      "bytes": 2914
     },
     {
-      "path": "assets/audio/beach.mp3",
-      "url": "https://summer-afternoon.vlucendo.com/assets/audio/beach.mp3",
-      "bytes": 470784
-    },
-    {
-      "path": "assets/audio/click1.mp3",
-      "url": "https://summer-afternoon.vlucendo.com/assets/audio/click1.mp3",
-      "bytes": 1728
-    },
-    {
-      "path": "assets/audio/footsteps.mp3",
-      "url": "https://summer-afternoon.vlucendo.com/assets/audio/footsteps.mp3",
-      "bytes": 53856
-    },
-    {
-      "path": "assets/audio/forest.mp3",
-      "url": "https://summer-afternoon.vlucendo.com/assets/audio/forest.mp3",
-      "bytes": 747311
-    },
-    {
-      "path": "assets/audio/song.mp3",
-      "url": "https://summer-afternoon.vlucendo.com/assets/audio/song.mp3",
-      "bytes": 1815552
-    },
-    {
-      "path": "assets/favicon16-6f28cc4a.png",
-      "url": "https://summer-afternoon.vlucendo.com/assets/favicon16-6f28cc4a.png",
-      "bytes": 395
-    },
-    {
-      "path": "assets/favicon32-e817b074.png",
-      "url": "https://summer-afternoon.vlucendo.com/assets/favicon32-e817b074.png",
-      "bytes": 639
-    },
-    {
-      "path": "assets/fonts/Stylish-Regular.woff",
-      "url": "https://summer-afternoon.vlucendo.com/assets/fonts/Stylish-Regular.woff",
-      "bytes": 2668908
-    },
-    {
-      "path": "assets/fonts/Stylish-Regular.woff2",
-      "url": "https://summer-afternoon.vlucendo.com/assets/fonts/Stylish-Regular.woff2",
-      "bytes": 957736
-    },
-    {
-      "path": "assets/geometries/alien-bones.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/alien-bones.bin",
-      "bytes": 607
-    },
-    {
-      "path": "assets/geometries/alien-chill.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/alien-chill.bin",
-      "bytes": 47933
-    },
-    {
-      "path": "assets/geometries/alien.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/alien.bin",
-      "bytes": 17805
-    },
-    {
-      "path": "assets/geometries/bird.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/bird.bin",
-      "bytes": 8170
-    },
-    {
-      "path": "assets/geometries/birds-curve.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/birds-curve.bin",
-      "bytes": 668
-    },
-    {
-      "path": "assets/geometries/blockers1.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/blockers1.bin",
-      "bytes": 3750
-    },
-    {
-      "path": "assets/geometries/blockers2.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/blockers2.bin",
-      "bytes": 1100
-    },
-    {
-      "path": "assets/geometries/bush-instances.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/bush-instances.bin",
-      "bytes": 1442
-    },
-    {
-      "path": "assets/geometries/bush-lod2.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/bush-lod2.bin",
-      "bytes": 1893
-    },
-    {
-      "path": "assets/geometries/bush-lod3.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/bush-lod3.bin",
-      "bytes": 1245
-    },
-    {
-      "path": "assets/geometries/bush.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/bush.bin",
-      "bytes": 2491
-    },
-    {
-      "path": "assets/geometries/cats-anim.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/cats-anim.bin",
-      "bytes": 2754
-    },
-    {
-      "path": "assets/geometries/cats-bones.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/cats-bones.bin",
-      "bytes": 310
-    },
-    {
-      "path": "assets/geometries/cats.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/cats.bin",
-      "bytes": 16909
-    },
-    {
-      "path": "assets/geometries/collider.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/collider.bin",
-      "bytes": 202213
-    },
-    {
-      "path": "assets/geometries/gossip.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/gossip.bin",
-      "bytes": 14059
-    },
-    {
-      "path": "assets/geometries/grass-instances.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/grass-instances.bin",
-      "bytes": 40629
-    },
-    {
-      "path": "assets/geometries/grass.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/grass.bin",
-      "bytes": 242
-    },
-    {
-      "path": "assets/geometries/house1.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/house1.bin",
-      "bytes": 16763
-    },
-    {
-      "path": "assets/geometries/house2.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/house2.bin",
-      "bytes": 10307
-    },
-    {
-      "path": "assets/geometries/house3.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/house3.bin",
-      "bytes": 18784
-    },
-    {
-      "path": "assets/geometries/kid-air.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/kid-air.bin",
-      "bytes": 3627
-    },
-    {
-      "path": "assets/geometries/kid-bones.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/kid-bones.bin",
-      "bytes": 555
-    },
-    {
-      "path": "assets/geometries/kid-bored.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/kid-bored.bin",
-      "bytes": 9355
-    },
-    {
-      "path": "assets/geometries/kid-idle.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/kid-idle.bin",
-      "bytes": 34088
-    },
-    {
-      "path": "assets/geometries/kid-run.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/kid-run.bin",
-      "bytes": 3855
-    },
-    {
-      "path": "assets/geometries/kid.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/kid.bin",
-      "bytes": 38594
-    },
-    {
-      "path": "assets/geometries/lightpost.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/lightpost.bin",
-      "bytes": 2676
-    },
-    {
-      "path": "assets/geometries/lightposts-instances.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/lightposts-instances.bin",
-      "bytes": 428
-    },
-    {
-      "path": "assets/geometries/lightposts-wires.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/lightposts-wires.bin",
-      "bytes": 2877
-    },
-    {
-      "path": "assets/geometries/machine-instances.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/machine-instances.bin",
-      "bytes": 330
-    },
-    {
-      "path": "assets/geometries/machine.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/machine.bin",
-      "bytes": 4718
-    },
-    {
-      "path": "assets/geometries/palmtree-instances.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/palmtree-instances.bin",
-      "bytes": 494
-    },
-    {
-      "path": "assets/geometries/palmtree-lod2.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/palmtree-lod2.bin",
-      "bytes": 3376
-    },
-    {
-      "path": "assets/geometries/palmtree.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/palmtree.bin",
-      "bytes": 5959
-    },
-    {
-      "path": "assets/geometries/parasol.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/parasol.bin",
-      "bytes": 4699
-    },
-    {
-      "path": "assets/geometries/rock1-instances.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/rock1-instances.bin",
-      "bytes": 614
-    },
-    {
-      "path": "assets/geometries/rock1-lod2.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/rock1-lod2.bin",
-      "bytes": 745
-    },
-    {
-      "path": "assets/geometries/rock1.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/rock1.bin",
-      "bytes": 1023
-    },
-    {
-      "path": "assets/geometries/rock2-instances.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/rock2-instances.bin",
-      "bytes": 694
-    },
-    {
-      "path": "assets/geometries/rock2-lod2.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/rock2-lod2.bin",
-      "bytes": 443
-    },
-    {
-      "path": "assets/geometries/rock2.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/rock2.bin",
-      "bytes": 619
-    },
-    {
-      "path": "assets/geometries/sandcastles1.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/sandcastles1.bin",
-      "bytes": 6026
-    },
-    {
-      "path": "assets/geometries/sandcastles2.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/sandcastles2.bin",
-      "bytes": 11258
-    },
-    {
-      "path": "assets/geometries/sign.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/sign.bin",
-      "bytes": 5963
-    },
-    {
-      "path": "assets/geometries/skydome.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/skydome.bin",
-      "bytes": 2329
-    },
-    {
-      "path": "assets/geometries/sloth-anim.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/sloth-anim.bin",
-      "bytes": 34764
-    },
-    {
-      "path": "assets/geometries/sloth-bones.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/sloth-bones.bin",
-      "bytes": 673
-    },
-    {
-      "path": "assets/geometries/sloth.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/sloth.bin",
-      "bytes": 24340
-    },
-    {
-      "path": "assets/geometries/terrain.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/terrain.bin",
-      "bytes": 29725
-    },
-    {
-      "path": "assets/geometries/tree-instances.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/tree-instances.bin",
-      "bytes": 1379
-    },
-    {
-      "path": "assets/geometries/tree-lod2.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/tree-lod2.bin",
-      "bytes": 6511
-    },
-    {
-      "path": "assets/geometries/tree-lod3.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/tree-lod3.bin",
-      "bytes": 4468
-    },
-    {
-      "path": "assets/geometries/tree.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/tree.bin",
-      "bytes": 7651
-    },
-    {
-      "path": "assets/geometries/ufo.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/ufo.bin",
-      "bytes": 12347
-    },
-    {
-      "path": "assets/geometries/warehouse1.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/warehouse1.bin",
-      "bytes": 5381
-    },
-    {
-      "path": "assets/geometries/warehouse2.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/warehouse2.bin",
-      "bytes": 5264
-    },
-    {
-      "path": "assets/geometries/warehouse3.bin",
-      "url": "https://summer-afternoon.vlucendo.com/assets/geometries/warehouse3.bin",
-      "bytes": 7911
-    },
-    {
-      "path": "assets/images/clouds_top-highq.png",
-      "url": "https://summer-afternoon.vlucendo.com/assets/images/clouds_top-highq.png",
-      "bytes": 3012759
-    },
-    {
-      "path": "assets/images/clouds_top.ktx2",
-      "url": "https://summer-afternoon.vlucendo.com/assets/images/clouds_top.ktx2",
-      "bytes": 217197
-    },
-    {
-      "path": "assets/images/controls/circles.png",
-      "url": "https://summer-afternoon.vlucendo.com/assets/images/controls/circles.png",
-      "bytes": 309610
-    },
-    {
-      "path": "assets/images/gossip.ktx2",
-      "url": "https://summer-afternoon.vlucendo.com/assets/images/gossip.ktx2",
-      "bytes": 62865
-    },
-    {
-      "path": "assets/images/grass-patches-highq.ktx2",
-      "url": "https://summer-afternoon.vlucendo.com/assets/images/grass-patches-highq.ktx2",
-      "bytes": 55603
-    },
-    {
-      "path": "assets/images/lut.CUBE_1.LUT.ktx2",
-      "url": "https://summer-afternoon.vlucendo.com/assets/images/lut.CUBE_1.LUT.ktx2",
-      "bytes": 575216
-    },
-    {
-      "path": "assets/images/masks.ktx2",
-      "url": "https://summer-afternoon.vlucendo.com/assets/images/masks.ktx2",
-      "bytes": 164212
-    },
-    {
-      "path": "assets/images/ramps.png",
-      "url": "https://summer-afternoon.vlucendo.com/assets/images/ramps.png",
-      "bytes": 12044
-    },
-    {
-      "path": "assets/images/sea1-normal-highq.ktx2",
-      "url": "https://summer-afternoon.vlucendo.com/assets/images/sea1-normal-highq.ktx2",
-      "bytes": 286061
-    },
-    {
-      "path": "assets/images/sky-srgb-highq.png",
-      "url": "https://summer-afternoon.vlucendo.com/assets/images/sky-srgb-highq.png",
-      "bytes": 117536
-    },
-    {
-      "path": "assets/images/skyflow-highq.ktx2",
-      "url": "https://summer-afternoon.vlucendo.com/assets/images/skyflow-highq.ktx2",
-      "bytes": 83939
-    },
-    {
-      "path": "assets/images/social.jpg",
-      "url": "https://summer-afternoon.vlucendo.com/assets/images/social.jpg",
-      "bytes": 107291
-    },
-    {
-      "path": "assets/images/terrain-details-highq.png",
-      "url": "https://summer-afternoon.vlucendo.com/assets/images/terrain-details-highq.png",
-      "bytes": 77703
-    },
-    {
-      "path": "assets/images/terrain-noises-highq.png",
-      "url": "https://summer-afternoon.vlucendo.com/assets/images/terrain-noises-highq.png",
-      "bytes": 142659
-    },
-    {
-      "path": "assets/images/terrain-road-highq.png",
-      "url": "https://summer-afternoon.vlucendo.com/assets/images/terrain-road-highq.png",
-      "bytes": 29189
-    },
-    {
-      "path": "assets/images/transition-intro.jpg",
-      "url": "https://summer-afternoon.vlucendo.com/assets/images/transition-intro.jpg",
-      "bytes": 341341
-    },
-    {
-      "path": "assets/index-a62100c2.js",
-      "url": "https://summer-afternoon.vlucendo.com/assets/index-a62100c2.js",
-      "bytes": 14453
-    },
-    {
-      "path": "assets/libs/basis/basis_transcoder.js",
-      "url": "https://summer-afternoon.vlucendo.com/assets/libs/basis/basis_transcoder.js",
-      "bytes": 67059
-    },
-    {
-      "path": "assets/libs/basis/basis_transcoder.wasm",
-      "url": "https://summer-afternoon.vlucendo.com/assets/libs/basis/basis_transcoder.wasm",
-      "bytes": 472914
-    },
-    {
-      "path": "assets/libs/draco/draco_decoder.wasm",
-      "url": "https://summer-afternoon.vlucendo.com/assets/libs/draco/draco_decoder.wasm",
-      "bytes": 283091
-    },
-    {
-      "path": "assets/libs/draco/draco_wasm_wrapper.js",
-      "url": "https://summer-afternoon.vlucendo.com/assets/libs/draco/draco_wasm_wrapper.js",
-      "bytes": 58916
+      "path": "favicon.ico",
+      "url": "https://neumorphism.io/favicon.ico",
+      "bytes": 15086
     },
     {
       "path": "index.html",
-      "url": "https://summer-afternoon.vlucendo.com/",
-      "bytes": 9094
+      "url": "https://neumorphism.io/",
+      "bytes": 36938
+    },
+    {
+      "path": "manifest.json",
+      "url": "https://neumorphism.io/manifest.json",
+      "bytes": 513
+    },
+    {
+      "path": "ogImage.png",
+      "url": "https://neumorphism.io/ogImage.png",
+      "bytes": 170897
+    },
+    {
+      "path": "static/css/main.2761d77e.css",
+      "url": "https://neumorphism.io/static/css/main.2761d77e.css",
+      "bytes": 27477
+    },
+    {
+      "path": "static/js/main.53725d7a.js",
+      "url": "https://neumorphism.io/static/js/main.53725d7a.js",
+      "bytes": 272020
     }
   ],
   "filesTruncated": false,
   "skipped": [
     {
-      "url": "https://summer-afternoon.vlucendo.com/assets/uv/uvchecker-srgb.png",
-      "reason": "HTTP 404"
-    },
-    {
-      "url": "https://summer-afternoon.vlucendo.com/assets/uv/uvchecker-srgb.ktx2",
-      "reason": "HTTP 404"
-    },
-    {
-      "url": "https://summer-afternoon.vlucendo.com/assets/controls/circles.png",
-      "reason": "HTTP 404"
+      "url": "https://analytics.pixelgalaxies.io/api/send",
+      "reason": "HTTP 405"
     }
   ]
 }
