@@ -16,13 +16,20 @@ class HomePageLinks(HTMLParser):
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
         self.local_references: list[str] = []
+        self.missing_image_alts: list[str] = []
         self.tags: set[str] = set()
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         self.tags.add(tag)
         attributes = {key.lower(): value or "" for key, value in attrs}
+        if tag == "img" and "alt" not in attributes:
+            self.missing_image_alts.append(attributes.get("src", "(missing src)"))
         for attribute in ("href", "src"):
             reference = attributes.get(attribute, "").strip()
+            if reference:
+                self.local_references.append(reference)
+        for candidate in attributes.get("srcset", "").split(","):
+            reference = candidate.strip().split(maxsplit=1)[0] if candidate.strip() else ""
             if reference:
                 self.local_references.append(reference)
 
@@ -45,6 +52,8 @@ def main() -> int:
     parser.close()
 
     errors: list[str] = []
+    for source in parser.missing_image_alts:
+        errors.append(f"Home-page image is missing alternative text: {source}")
     for reference in parser.local_references:
         target = local_file(reference)
         if target is not None and not target.exists():

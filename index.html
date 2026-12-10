@@ -3,15 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#172c30">
+  <meta name="theme-color" content="#08191d">
   <meta name="description" content="Piper's Hill College is an inclusive, co-educational post-primary school in Naas, Co. Kildare. Explore admissions, learning, school life and family information.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Piper's Hill College">
-  <meta property="og:title" content="Piper's Hill College | Learn, grow and belong">
+  <meta property="og:title" content="Piper's Hill College | Learn with purpose">
   <meta property="og:description" content="An inclusive, co-educational post-primary school community in Naas, Co. Kildare.">
-  <title>Piper's Hill College | Learn, grow and belong</title>
+  <title>Piper's Hill College | Learn with purpose</title>
   <link rel="icon" type="image/png" href="Images/Site/HeaderLogo.png">
+  <link rel="preload" as="image" href="Images/Site/Optimized/community.webp" type="image/webp" fetchpriority="high">
   <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="site-glass.css">
   <script src="site-index.js" defer></script>
   <script src="site.js" defer></script>
 </head>
@@ -24,21 +26,21 @@
         <svg aria-hidden="true" viewBox="0 0 20 20" focusable="false"><path d="M10 18s6-5.25 6-10a6 6 0 1 0-12 0c0 4.75 6 10 6 10Z"/><circle cx="10" cy="8" r="2"/></svg>
         Naas, Co. Kildare <span class="utility-dot" aria-hidden="true">·</span> A KWETB school
       </p>
-      <div class="utility-links" aria-label="School services">
+      <nav class="utility-links" aria-label="School services">
         <a href="https://www.gmail.com" target="_blank" rel="noopener noreferrer">School email <span aria-hidden="true">↗</span></a>
         <a href="https://www.office.com" target="_blank" rel="noopener noreferrer">Microsoft 365 <span aria-hidden="true">↗</span></a>
         <a href="https://app.tyro.school/" target="_blank" rel="noopener noreferrer">Tyro <span aria-hidden="true">↗</span></a>
-      </div>
+      </nav>
     </div>
   </div>
 
   <header class="site-header" id="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="Piper's Hill College home">
-        <img src="Images/Site/HeaderLogo.png" alt="" width="64" height="64">
+        <span class="brand-mark" aria-hidden="true"><img src="Images/Site/HeaderLogo.png" alt="" width="96" height="115"></span>
         <span class="brand-copy">
           <strong>Piper's Hill College</strong>
-          <span>Learn · Grow · Belong</span>
+          <span>Naas · County Kildare</span>
         </span>
       </a>
 
@@ -97,28 +99,35 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span> Inclusive learning · Naas, Ireland</p>
-          <h1 id="hero-title">A place to <span>learn,</span><br>grow and belong.</h1>
-          <p class="hero-lede">Piper's Hill College is a welcoming school community where every student is encouraged, supported and challenged to find their path.</p>
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span> Co-educational post-primary · Naas, Kildare</p>
+          <h1 id="hero-title">Learn with <span>purpose.</span><br>Grow with confidence.</h1>
+          <p class="hero-lede">High expectations, a broad curriculum and a welcoming community help every student discover their strengths and take their next step.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="page/Admission-2027-28/61747/Index.html">Explore admissions <svg aria-hidden="true" viewBox="0 0 20 20" focusable="false"><path d="M4 10h11M10 5l5 5-5 5"/></svg></a>
+            <a class="button button-primary" href="page/Admission-2027-28/61747/Index.html">Admissions 2027/28 <svg aria-hidden="true" viewBox="0 0 20 20" focusable="false"><path d="M4 10h11M10 5l5 5-5 5"/></svg></a>
             <a class="text-link" href="page/Principals-Welcome/50113/Index.html">Discover our school <span aria-hidden="true">→</span></a>
           </div>
           <div class="hero-note">
-            <span class="hero-note-icon" aria-hidden="true"><svg viewBox="0 0 20 20" focusable="false"><path d="M10 1.8 12.5 7l5.7.8-4.1 4 .9 5.7L10 14.8l-5.1 2.7.9-5.7-4.1-4L7.5 7 10 1.8Z"/></svg></span>
-            <span>Be respectful. Be responsible. Be ready.</span>
+            <span class="hero-note-mark" aria-hidden="true">PHC</span>
+            <span><strong>Our standard</strong> · Be respectful · Be responsible · Be ready.</span>
           </div>
         </div>
         <div class="hero-visual">
           <div class="hero-image-frame">
-            <img class="hero-image" src="Images/Site/Home.jpg" alt="A student concentrating on their work in a Piper's Hill College classroom" width="958" height="513" fetchpriority="high">
+            <picture class="hero-picture">
+              <source srcset="Images/Site/Optimized/community.webp" type="image/webp">
+              <img class="hero-image" src="Images/Site/MediaPanel/Screen3.jpg" alt="Piper's Hill College students gathered at the school entrance in Naas" width="1800" height="800" fetchpriority="high" decoding="async">
+            </picture>
+            <div class="hero-photo-wash" aria-hidden="true"></div>
+            <div class="hero-caption glass-panel">
+              <span class="caption-kicker">OUR COMMUNITY · NAAS</span>
+              <strong>Learning, together.</strong>
+              <span class="caption-place">Piper's Hill College · KWETB</span>
+            </div>
           </div>
-          <div class="hero-caption">
-            <span class="caption-kicker">Piper's Hill College</span>
-            <strong>Learning, together.</strong>
-            <span class="caption-place">Naas · County Kildare</span>
+          <div class="hero-visual-foot">
+            <span>County Kildare, Ireland</span>
+            <a href="page/Mission-Statement/50390/Index.html">Our mission <span aria-hidden="true">↗</span></a>
           </div>
-          <div class="hero-index" aria-hidden="true"><span>PHC</span><span>01 / 03</span></div>
         </div>
       </div>
       <div class="hero-bottom-rule" aria-hidden="true"></div>
@@ -196,6 +205,41 @@
             <div class="value-item"><span>03</span><strong>Ready</strong></div>
           </div>
           <a class="text-link mission-link" href="page/Mission-Statement/50390/Index.html">Our mission and ethos <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="learning-showcase" aria-labelledby="showcase-title">
+      <div class="container">
+        <div class="section-heading showcase-heading">
+          <div>
+            <p class="eyebrow">Learning in action</p>
+            <h2 id="showcase-title">Different ways to find your strengths.</h2>
+          </div>
+          <p>Support, creativity and practical experience — all part of a broad school life.</p>
+        </div>
+        <div class="showcase-grid">
+          <figure class="showcase-card">
+            <img src="Images/Site/Optimized/classroom.webp" alt="A teacher supporting students as they learn with digital tablets" width="960" height="427" loading="lazy" decoding="async">
+            <figcaption>
+              <span class="showcase-kicker">01 <i aria-hidden="true">/</i> Guided learning</span>
+              <strong>Room to ask, space to grow.</strong>
+            </figcaption>
+          </figure>
+          <figure class="showcase-card">
+            <img src="Images/Site/Optimized/music.webp" alt="Piper's Hill College students playing together in a music room" width="960" height="427" loading="lazy" decoding="async">
+            <figcaption>
+              <span class="showcase-kicker">02 <i aria-hidden="true">/</i> Creative confidence</span>
+              <strong>Find your voice.</strong>
+            </figcaption>
+          </figure>
+          <figure class="showcase-card">
+            <img src="Images/Site/Optimized/workshop.webp" alt="A student learning a practical skill with a teacher in the college workshop" width="960" height="427" loading="lazy" decoding="async">
+            <figcaption>
+              <span class="showcase-kicker">03 <i aria-hidden="true">/</i> Hands-on discovery</span>
+              <strong>Build skills by doing.</strong>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -319,7 +363,7 @@
     <div class="container footer-main">
       <div class="footer-brand">
         <a class="brand brand-footer" href="index.html" aria-label="Piper's Hill College home">
-          <img src="Images/Site/HeaderLogo.png" alt="" width="60" height="60">
+          <span class="brand-mark" aria-hidden="true"><img src="Images/Site/HeaderLogo.png" alt="" width="96" height="115"></span>
           <span class="brand-copy"><strong>Piper's Hill College</strong><span>Learn · Grow · Belong</span></span>
         </a>
         <p>An inclusive, co-educational post-primary school in Naas, Co. Kildare.</p>
