@@ -1,30 +1,17 @@
-Piper's Hill College — refreshed static website
+Site Archiver v6 — offline archive
+Source : https://akella.github.io/codevember-2026/26/
+Generated : 2026-12-14T09:45:40.480Z
+Entry point : codevember-2026/26/index.html
 
-This repository contains an offline snapshot of the Piper's Hill College website
-(source: https://www.phcol.ie/), captured on 10 December 2026, plus a redesigned
-front page and a shared responsive styling layer for the preserved content pages.
+1. Unzip this archive.
+2. Open "codevember-2026/26/index.html" in a browser — this is a best-effort offline copy.
+3. If file:// blocks ES modules, serve the extracted folder from a local HTTP server.
+4. Selected scope: unlimited. Current Page and Page + URL Variations stay on the selected page family; Site Crawl follows same-origin links/sitemaps up to 50 pages; Full Website follows same-origin links and discovered sitemaps without an app page cap.
+5. No default file-count, per-file, or total-byte ceiling is enabled. The 50-page Site Crawl limit is an explicit scope choice. Browser CORS, device/browser memory and storage, download behavior, request timeouts, and site access rules/rate limits still apply.
+6. Full-site DOM, CSSOM, JavaScript, performance-entry, Cache Storage, sitemap, HLS, and DASH discovery has no fixed app-level count/size cap; live media is a one-time snapshot. robots.txt is used to find sitemap declarations.
+7. Direct media and referenced HLS/DASH segments are saved when accessible; HLS encryption keys are omitted and no protected stream is decrypted.
+8. DRM, login/paywall controls, bot checks and browser CORS are not bypassed. Retry-After requests over 60 seconds stop further requests to that origin for this run.
+9. "_archive-manifest.json" lists saved files and every reported failure/skip.
 
-GETTING STARTED
-1. Serve the repository root with a static web server, for example:
-      python3 -m http.server 8000
-   Then visit http://localhost:8000, or open index.html in a browser.
-2. The redesigned home page is the entry point. Navigation links lead to local
-   copies of the school's existing pages and documents.
-3. The home-page search works locally; search terms are not sent to a service.
-4. To refresh its catalogue after adding/removing archived HTML pages, run:
-      python3 scripts/build_search_index.py
-   To check it without changing files, run:
-      python3 scripts/build_search_index.py --check
-
-ABOUT THE SNAPSHOT
-The archived CMS pages and assets remain in their original folders so existing
-content and document links continue to work. The static copy cannot reproduce
-server-side actions (for example, calendar controls or forms that post back to
-the original CMS), and some third-party embeds or services may require internet
-access. _archive-manifest.json is retained as metadata for the original capture;
-it does not include the redesign files added afterward.
-
-The front page and its search/navigation scripts are framework-free and use
-local assets. Archived page styles are kept in Inc/Styles. The original duplicated
-theme files now import one shared LegacyBase.css and ModernOverrides.css. This
-adds a responsive and readability layer while retaining the old stylesheet URLs.
+Saved : 360 files in 48 folders (56.01 MB)
+Failed/skipped : 18 (see manifest for URL and reason)
